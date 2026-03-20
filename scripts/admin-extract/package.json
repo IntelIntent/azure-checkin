@@ -14,6 +14,6 @@
   "dependencies": {
     "degit": "^2.8.4",
     "globby": "^12.0.2",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.1.1"
   }
 }
